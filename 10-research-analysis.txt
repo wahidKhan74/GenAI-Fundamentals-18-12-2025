@@ -1,0 +1,16 @@
+//Streamlining Literature Surveys on LLM Impact with Consensus GPT
+
+
+Scenario: 
+A researcher is conducting a literature survey on the impact of large language models (LLMs) on natural language 
+understanding (NLU) tasks. They aim to gather and analyze recent studies that explore the advancements in LLMs, 
+particularly in areas such as question answering, text summarization, and sentiment analysis. The researcher intends 
+to identify key trends, challenges, and potential future directions. They also plan to highlight the role of 
+fine-tuning and transfer learning in enhancing the performance of LLMs on various NLU tasks.
+
+Prompt: 
+Conduct a literature survey on the impact of large language models on natural language understanding tasks. 
+Focus on recent studies that explore advancements in question answering, text summarization, and sentiment analysis.
+Analyze the key trends and challenges in the field and discuss the role of fine-tuning and transfer learning in improving
+LLM performance on NLU tasks. Provide a summary of your findings, highlighting potential future directions for research
+in this area.

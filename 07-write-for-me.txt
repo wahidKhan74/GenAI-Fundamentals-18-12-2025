@@ -1,0 +1,17 @@
+Objective: 
+To create engaging and relevant marketing content for an eco-friendly reusable water bottle 
+using "Write For Me GPT", aiming to connect authentically with environmentally conscious consumers
+
+Scenario: 
+You're preparing to launch an eco-friendly reusable water bottle made from sustainable materials. 
+Your target audience is environmentally conscious individuals who are active and health-conscious. 
+You aim to highlight the benefits of your product over single-use plastic bottles, emphasizing sustainability, 
+health benefits, and your commitment to reducing plastic waste. 
+Your goal is to connect with potential customers who value eco-friendly alternatives to everyday products.
+
+Prompt: 
+Create a compelling blog post for our new eco-friendly reusable water bottle product. 
+The blog post should introduce the product and its unique features, discuss the importance 
+of reducing single-use plastic in our daily lives, and highlight the health and environmental 
+benefits of choosing our sustainable water bottle. The tone should be informative, 
+engaging, and persuasive, aiming to connect with health-conscious and environmentally aware individuals.

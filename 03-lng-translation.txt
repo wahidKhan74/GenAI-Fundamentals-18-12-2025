@@ -1,0 +1,16 @@
+Multilingual Book Translation Using ChatGPT
+
+Scenario: 
+Imagine an online bookstore that offers a variety of titles in multiple languages to cater to a global audience. 
+To expand its reach and provide readers with books in their preferred language, the bookstore utilizes 
+ChatGPT for real-time book translation.
+
+
+Prompt: 
+Translate the following book excerpt into multiple languages to make it accessible to a broader audience.
+
+Excerpt from the book:
+"Journeys through the Echoes" is a captivating exploration of ancient civilizations around the globe.
+ In one chapter, the author delves into the hidden cities of the Amazon, revealing secrets that have 
+ been shrouded in mystery for centuries. This passage provides insights into the rituals and customs 
+ of the tribes, their architectural innovations, and their profound connection with nature.

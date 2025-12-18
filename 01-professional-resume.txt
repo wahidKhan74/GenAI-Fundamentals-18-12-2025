@@ -1,0 +1,31 @@
+Candidate profile: Name: Alex Johnson Experience: 5 years Industry: Information Technology Skillset: Programming languages: Python, Java, and JavaScript 
+Frameworks and technologies: Django, React, Node.js, and Docker Database management: PostgreSQL and MongoDB
+DevOps and Cloud: AWS, Jenkins, and Kubernetes Soft skills: Excellent communication, team leadership, project management, 
+and problem-solving Job description Alex is willing to apply:
+● Position: Full Stack Developer
+● Company: Innovative Tech Solutions
+● Location: San Francisco, California
+
+Job responsibility:
+● Develop front-end website architecture and back-end website applications
+● Ensure the responsiveness of applications and work alongside graphic designers for web design features
+● See-through a project from conception to finished product
+● Design and develop APIs
+● Stay abreast of developments in web applications and programming languages
+
+Required skill and qualification:
+● Strong organizational and project management skills
+● Proficiency with fundamental front-end languages such as HTML, CSS, and JavaScript
+● Familiarity with JavaScript frameworks such as Angular JS, React, and Amber
+● Proficiency with server-side languages such as Python, Ruby, Java, and PHP
+● Familiarity with database technology such as MySQL, Oracle, and MongoDB
+● Excellent verbal communication skills
+● Good problem-solving skills
+● Attention to detail
+
+Create a resume for Alex Johnson that showcases his 5-year journey in the IT industry as a full-stack developer. 
+It should highlight his expertise in Python, Java, JavaScript, and key frameworks like Django and React,
+as well as his skills in database and cloud technologies like PostgreSQL, MongoDB, and AWS.
+The resume must emphasize Alex's leadership in project development, team collaboration, passion for technology, 
+and continuous learning. Align the resume with the Full Stack Developer role at Innovative Tech Solutions, 
+focusing on his relevant technical and soft skills matching the job's requirements.
