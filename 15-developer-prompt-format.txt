@@ -1,0 +1,16 @@
+Act as a [ROLE].
+
+Tech Stack:
+[Language, framework, version]
+
+Context:
+[What the app does / current state]
+
+Task:
+[What you want to build or fix]
+
+Constraints:
+[Performance, security, standards]
+
+Output:
+[Code / Explanation / Steps]
