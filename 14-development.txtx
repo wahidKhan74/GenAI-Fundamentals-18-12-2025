@@ -1,0 +1,15 @@
+Act as a frontend developer need to create a dynamic website using
+
+Tech Stack:
+HTML, Tailwind CSS, Vanilla JS
+
+Task:
+Create a responsive ecommerce website with:
+- Image / icon
+- login , registration and about pages
+- Product list
+- Add to Cart button
+- Checkout 
+
+Output:
+HTML + Tailwind classes + Js DOM only.

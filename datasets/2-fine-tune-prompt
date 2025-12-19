@@ -1,0 +1,19 @@
+Act as a product manager for an e-commerce platform.
+
+Context:
+The dataset contains customer reviews and ratings across multiple products and categories.
+
+Task:
+Identify the top recurring customer pain points mentioned in negative and mixed reviews.
+
+Rules:
+- Group similar issues together (e.g., delivery delay, poor quality, damaged packaging)
+- Ignore isolated one-off complaints
+- Focus on issues impacting customer retention
+
+Output format:
+Provide a prioritized list:
+1. Pain Point
+2. Frequency (High / Medium / Low)
+3. Affected Categories
+4. Example Customer Quote

@@ -1,0 +1,11 @@
+Feedback ID,Customer Name,Product,Category,Rating (1-5),Feedback Text,Date,Sentiment,Country
+1001,Sarah M.,Wireless Earbuds,Electronics,5,Amazing sound quality and battery life. Totally worth the price!,2025-06-15,Positive,USA
+1002,Rajeev K.,Organic Shampoo,Beauty,4,"Good product, works well, but the cap was broken when delivered.",2025-06-16,Mixed,India
+1003,Julia T.,Yoga Mat,Fitness,3,The mat is okay but it slips on tiled floors.,2025-06-17,Neutral,Canada
+1004,Ahmed R.,LED Desk Lamp,Home & Living,5,Super bright and energy efficient. Loved the adjustable neck.,2025-06-17,Positive,UAE
+1005,Maria G.,Leather Wallet,Accessories,2,Looks good but started peeling after two weeks.,2025-06-18,Negative,Spain
+1006,Chen L.,Bluetooth Speaker,Electronics,5,"Loud, clear sound and beautiful design. Must-have for music lovers.",2025-06-18,Appreciative,China
+1007,John D.,Running Shoes,Footwear,1,Terrible fit and caused blisters. Not recommended.,2025-06-19,Negative,USA
+1008,Amina B.,Silk Scarf,Fashion,4,"The scarf is elegant, but the color was slightly different from the photo.",2025-06-19,Mixed,Morocco
+1009,Kenji M.,Travel Backpack,Bags,5,Perfect for short trips. Great compartments and comfortable straps.,2025-06-20,Positive,Japan
+1010,Laura S.,Stainless Bottle,Kitchenware,3,Keeps water cold but dents easily if dropped.,2025-06-20,Neutral,Australia

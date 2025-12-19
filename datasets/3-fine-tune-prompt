@@ -1,0 +1,16 @@
+Act as a senior e-commerce product strategist.
+
+Context:
+You are analyzing customer feedback data including ratings and written reviews.
+
+Task:
+Based on the negative and mixed feedback, suggest actionable product or process improvements.
+
+Rules:
+- Each recommendation must be actionable
+- Map each recommendation to a specific customer issue
+- Avoid generic advice
+
+Output format:
+Return a table:
+Issue | Recommendation | Expected Impact | Priority (High/Medium/Low)

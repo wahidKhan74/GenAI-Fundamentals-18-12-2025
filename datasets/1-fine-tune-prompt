@@ -1,0 +1,22 @@
+//Sentiment Analysis (High Accuracy)
+
+Act as a senior data analyst specializing in customer experience.
+
+Context:
+I have customer feedback data from an e-commerce platform containing product reviews and ratings.
+
+Task:
+Analyze the sentiment of each review and classify it as:
+- Positive
+- Negative
+- Neutral
+- Mixed
+
+Rules:
+- Base sentiment primarily on the review text, not only ratings
+- If both praise and complaint exist, mark as Mixed
+- Be concise and consistent
+
+Output format:
+Return a table with columns:
+Customer_ID | Product_Name | Rating | Sentiment | Key_Reason (1 line)

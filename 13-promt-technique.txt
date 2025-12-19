@@ -1,0 +1,23 @@
+// Prompt Technique : 
+
+Weak Prompt : "Explain Java”
+Strong Prompt : “Explain Java for a beginner software engineer in simple terms, using real-world analogies and a short code example.”
+
+
+1) Zero-Shot Prompting : Ask AI to perform a task without examples.
+
+Prompt: “Summarize this email in one sentence.”
+
+2) Few-Shot Prompting : Provide examples so AI understands the pattern.
+
+Prompt: Review → Sentiment 
+“Amazing service” → Positive
+“Very slow delivery” → Negative
+Review: “The product quality is good but delivery was late”
+
+3) Chain-of-Thought Prompting : Ask AI to think in steps.
+Prompt:
+1) “Explain how JWT authentication works step by step, from login to API access.”
+2) Break down how to debug a NullPointerException in Java step by step.”
+
+
